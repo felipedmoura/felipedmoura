@@ -1,83 +1,58 @@
 # Hi 👋, I'm Felipe Moura
 
-### Software Engineer | Backend Engineering · SaaS Architecture · Distributed Systems
+### Software Engineer & Partner at Ignis Vision · Multi-tenant B2B SaaS · TypeScript · Laravel · Production Reliability
 
-I build and operate software that solves real business problems — from backend architecture and distributed systems to infrastructure and production environments.
+I build and operate B2B software that solves real business problems, from architecture to production. I lead a team of 3 engineers at **Ignis Vision**, where I own architecture, CI/CD and observability for SaaS products used by client companies in healthcare, retail and food service. I work directly with clients, turning business requirements into maintainable software.
 
-Currently working as a **Senior Software Engineer at Ignis Vision**, leading the technical development of B2B SaaS products, designing multi-tenant architectures, building reliable backend systems, and managing production infrastructure.
-
-My work goes beyond writing code. I enjoy understanding how systems behave under real-world conditions, making architectural decisions, improving reliability, and turning complex business requirements into maintainable software.
+📍 Teresina, Brazil (UTC-3) · 🌎 Remote · 🗣️ Portuguese (native), English (C1)
 
 ### ⚡ What I Work On
 
-- **Backend Engineering:** Building APIs, asynchronous workflows, event-driven systems, and scalable application architectures.
-- **SaaS Architecture:** Multi-tenant systems, tenant isolation, access control, auditing, and domain-driven design.
-- **Infrastructure & DevOps:** Linux servers, Docker, CI/CD pipelines, deployment automation, monitoring, and production operations.
-- **Distributed Systems:** Message brokers, background processing, real-time communication, and service integration.
-- **Applied AI:** RAG pipelines and agentic workflows with guardrails, policy constraints, and controlled tool execution.
+- **Backend & SaaS architecture:** multi-tenant systems, tenant isolation, RBAC, audit trails, APIs and async workflows (Laravel, Node.js).
+- **Full stack:** web and mobile apps with React, React Native, TypeScript and Expo; real-time features with WebSockets.
+- **Production & DevOps:** Linux VPS, Docker Compose, GitLab CI/CD, backups and rollback, monitoring with Prometheus and Grafana.
+- **Integrations:** Brazilian e-invoicing (NF-e/NFS-e), WhatsApp Business API and other third-party APIs.
+- **Applied AI:** RAG and AI agents with guardrails and controlled tool execution.
 
 ### 🛠 Tech Stack
 
-**Languages & Backend**
+**Languages:** TypeScript · JavaScript · PHP · Go · SQL · Python
 
-PHP · Laravel · TypeScript · JavaScript · Node.js · Go · Python · SQL · Rust
+**Backend & data:** Laravel · Node.js · REST APIs · Redis · RabbitMQ · WebSockets · PostgreSQL · MySQL
 
-**Frontend & Applications**
+**Frontend, mobile & desktop:** React · Vue.js · React Native · Expo · Electron · Tailwind CSS
 
-React · React Native · Expo · Electron · Vite · Tailwind CSS
+**Infrastructure:** Linux · Docker Compose · GitLab CI/CD · Nginx · Prometheus · Grafana
 
-**Databases & Messaging**
-
-PostgreSQL · MySQL · MongoDB · Redis · RabbitMQ · Apache Kafka · WebSockets
-
-**Infrastructure & DevOps**
-
-Linux · Docker · Docker Compose · GitLab CI/CD · Nginx · Apache · Prometheus · Grafana · VPS · OVHcloud
-
-**Architecture & Engineering**
-
-Multi-tenancy · Distributed Systems · Event-Driven Architecture · Microservices · DDD · SOLID · REST APIs · RBAC
-
-**AI Engineering**
-
-RAG · AI Agents · Tool Integration · Guardrails · Policy-Constrained Workflows
+**Architecture & AI:** Multi-tenancy · RBAC · async workflows · audit logging · LGPD · RAG · AI agents
 
 ### 🚀 Things I've Built
 
-I enjoy building products from the ground up and taking them beyond development into real production environments.
-
-- **GereMais** — A multi-tenant business management platform, with ERP capabilities, operational workflows, integrations, and offline support.
-- **GereFood** — A restaurant management and digital commerce ecosystem, combining business operations, customer experience, and integrations.
-- **MentSync** — A platform focused on mentorship and professional development, including real-time communication infrastructure.
-- **NetworkingGame** — A platform designed to make professional networking more interactive and engaging.
+- **[HelpMeDev](https://helpmedev.com.br/)**: free, open-source developer tools that run in the browser, no sign-up. [Source code](https://github.com/felipedmoura/helpmedev).
+- **[GereMais](https://geremais.com/)**: cloud ERP for retailers and distributors; multi-tenant, with async pipelines and fiscal integration.
+- **[MentSync](https://mentsync.com.br/)**: clinical management platform with encryption, RBAC, audit trails and video sessions.
+- **[GereFood](https://gerefood.com.br/)**: operations system for burger shops and restaurants.
+- **[NetworkingGame](https://networkinggame.com.br/)**: gamified networking platform for in-person events.
 
 ### 📈 Engineering Highlights
 
-- Optimized critical data-processing workflows, reducing execution time by **25–40%**.
-- Improved notification processing capacity and reduced delays by approximately **30%**.
-- Designed and operated multi-server production environments.
-- Implemented CI/CD, monitoring, deployment automation, and recovery practices.
-- Built multi-tenant SaaS solutions with granular access control and data isolation.
+- Cut execution time of critical data-processing flows by **25–40%** at Inove Dados.
+- Reduced notification delays by about **30%**.
+- Supported hospital workflows of **3,000+ operations per day**.
+- Lead a team of **3 engineers** (code review, mentoring, engineering standards).
 
 ### 🎓 Background
 
-- B.Sc. in Computer Science — Federal University of Piauí (UFPI).
-- MBA in Artificial Intelligence and Data Science in Healthcare — PUCRS (in progress).
-- Portuguese: Native | English: Advanced (C1).
+- B.Sc. in Computer Science, Federal University of Piauí (UFPI)
+- MBA in Artificial Intelligence and Data Science in Healthcare, PUCRS (in progress)
 
-### 🔧 Development Workflow
+### 🔧 Where my work lives
 
-Git is part of my daily workflow, with most of my professional development taking place on **GitLab**.
-
-- Git & GitLab — Version control, branching strategies, merge requests, and code reviews.
-- GitLab CI/CD — Automated pipelines, testing, deployment, and release workflows.
-- GitHub — Open-source projects, personal experiments, and developer community.
+Most of my professional work is private and happens on **GitLab** (merge requests, code review, CI/CD). This GitHub hosts my open-source projects.
 
 ### 🤝 Let's Connect
 
-I'm always interested in discussing software architecture, backend engineering, distributed systems, SaaS products, and applied AI.
-
 - [LinkedIn](https://linkedin.com/in/felipedmoura)
-- [Portfolio](https://felipemoura.dev)
+- [Portfolio](https://felipemoura.ignisvision.com/)
 - [GitLab](https://gitlab.com/felipemoura.developer)
 - [Email](mailto:felipemoura.developer@gmail.com)
